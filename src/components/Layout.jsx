@@ -426,7 +426,7 @@ const Terminal = ({ files }) => {
 const initialFileContents = {
     "intro.test.js": {
         readOnly: true,
-        content: `// Lesson: Writing your first tests
+        content: `// Lesson: Writing your first unit tests
 import { describe, test, it, expect } from "vitest";
 import { calculateAverage, fizzBuzz, max } from "../intro";
 
@@ -482,7 +482,7 @@ describe("calculateAverage", () => {
 
     "intro.js": {
         readOnly: false,
-        content: `// Lesson: Writing your first tests
+        content: `// Lesson: Writing your first unit tests
 export function max(a, b) {
   return a > b ? a : b;
 }

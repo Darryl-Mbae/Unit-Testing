@@ -2,7 +2,8 @@
 
 An interactive, browser-based unit testing playground built with React and Vite. It simulates a VS Code-like environment where you can write JavaScript functions and run tests against them — all in the browser.
 
-![VS Code UI](public/images/vs-code.png)
+<img width="2314" height="1444" alt="image" src="https://github.com/user-attachments/assets/bbe00221-9cc5-432d-8a4b-e033d5ce56cc" />
+
 
 ## Features
 
